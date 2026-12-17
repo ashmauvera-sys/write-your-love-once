@@ -1,0 +1,4 @@
+Contact: https://github.com/ashmauvera-sys/write-your-love-once/security/advisories/new
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: en, tl
+Canonical: https://ashmauvera-sys.github.io/write-your-love-once/.well-known/security.txt
